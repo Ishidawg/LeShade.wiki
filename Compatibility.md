@@ -37,3 +37,4 @@ Easier understanding _(I like the way RenoDX does)_.
 | 🟩      |Cyberpunk 2077                      	       | DX12 	  |  Steam   | Cachy OS	|No FrameGen, RT or Upscaling
 | 🟧      |Death Stranding 2: On the Beach     	       | DX12 	  |  Steam   | Cachy OS	|Any upscaler besides PICO causes missing visuals, only HUD elements remain
 | 🟥      |American McGee's Alice (2011)     	       | OpenGL   |  Heroic  | Cachy OS	|Tried download `dinput.dll`, use another Wine version, run with proton, use older ReShade official installer...
+| 🟩      |Red Dead Redemption 2                       | Vulkan 	|  Steam   | Cachy OS	|None
